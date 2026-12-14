@@ -28,7 +28,6 @@
     //"helpers:pinGitHubActionDigestsToSemver",
     // Additions to config:best-practices.
     ":automergeDigest",
-    ":automergePatch",
     ":automergeMinor",
   ],
 
